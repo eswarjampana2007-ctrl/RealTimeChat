@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatFlow - Real Time Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Google Login and Username Registration -->
+    <div class="auth-container" id="auth-container">
+
+        <h1>ChatFlow</h1>
+        <p>Connect with your friends</p>
+
+        <button id="google-login-button">
+            Continue with Google
+        </button>
+
+        <div id="username-section" style="display:none;">
+
+            <h2>Choose your username</h2>
+
+            <input type="text" id="username" placeholder="Example: eswar2007" maxlength="20" autocomplete="username">
+
+            <button id="save-username-button">
+                Create Account
+            </button>
+
+        </div>
+
+        <p id="status"></p>
+
+    </div>
+
+
+    <!-- Main Chat Application -->
+    <div id="chat-container" style="display:none;">
+
+        <!-- Header -->
+        <header class="chat-header">
+
+            <div>
+                <h1>ChatFlow</h1>
+                <p id="user-name"></p>
+            </div>
+
+            <button id="logout-button">Logout</button>
+
+        </header>
+
+
+        <!-- Theme Selection -->
+        <div class="theme-container">
+
+            <label for="theme-selector">
+                🎨 Choose Your Chat Theme
+            </label>
+
+            <select id="theme-selector">
+
+                <option value="classic">☀️ Classic</option>
+                <option value="love">❤️ Love</option>
+                <option value="friendship">🤝 Friendship</option>
+                <option value="business">💼 Business</option>
+                <option value="purple">💜 Purple</option>
+                <option value="sunset">🌅 Sunset</option>
+                <option value="ocean">🌊 Ocean</option>
+                <option value="nature">🌸 Nature</option>
+                <option value="dark">🌙 Dark</option>
+                <option value="neon">✨ Neon</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- Main Chat -->
+        <main class="chat-main">
+
+            <section class="chat-box">
+
+                <div class="chat-title">
+                    <h2>Messages</h2>
+                    <p>Start a conversation</p>
+                </div>
+
+
+                <!-- Friend Search -->
+                <div class="recipient-area">
+
+                    <label for="recipient-uid">
+                        Friend's Username
+                    </label>
+
+                    <input type="text" id="recipient-uid" placeholder="Enter friend's username">
+
+                    <button id="start-chat-button">
+                        Start Chat
+                    </button>
+
+                </div>
+
+
+                <!-- Messages -->
+                <div id="messages-list" class="messages-list">
+
+                    <p class="welcome-message">
+                        Welcome to ChatFlow!
+                        Start a conversation with a friend.
+                    </p>
+
+                </div>
+
+
+                <!-- Typing Indicator -->
+                <p id="typing-indicator"></p>
+
+
+                <!-- Message Input and Emoji -->
+                <div class="message-area">
+
+                    <button id="emoji-button" type="button">
+                        😊
+                    </button>
+
+                    <input type="text" id="message-input" placeholder="Type your message...">
+
+                    <button id="send-button">
+                        Send
+                    </button>
+
+                </div>
+
+
+                <!-- Emoji Picker -->
+                <div id="emoji-picker" style="display:none;">
+
+                    <button type="button">😀</button>
+                    <button type="button">😂</button>
+                    <button type="button">😍</button>
+                    <button type="button">🥰</button>
+                    <button type="button">❤️</button>
+                    <button type="button">🔥</button>
+                    <button type="button">👍</button>
+                    <button type="button">👏</button>
+                    <button type="button">🎉</button>
+                    <button type="button">😎</button>
+                    <button type="button">😭</button>
+                    <button type="button">🙏</button>
+
+                </div>
+
+
+                <!-- Chat Status -->
+                <p id="chat-status"></p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
